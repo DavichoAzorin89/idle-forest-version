@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "build": 10,
+  "version": "1.0.11",
+  "build": 11,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Bosque cerrado: no se puede pasar sin talar. El río, el puente viejo y un campamento abandonado se descubren abriendo el bosque. Matorral entre los árboles, niebla a lo lejos y rumor del río."
+  "notes": "Minimapa con lo descubierto y marcas propias (toca el minimapa). Los tocones se hunden solos al cabo de unos minutos. Hallazgos: río, puente viejo y campamento abandonado."
 }
