@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "build": 8,
+  "version": "1.0.9",
+  "build": 9,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": ["Llega el aserradero: los troncos se convierten en tablas", "Almacén con límite, piedra de las rocas y nuevos oficios", "Bosque antiguo y profundo con árboles más duros", "Encargos cortos con premio", "La aldea ya no se queda parada"]
+  "notes": "Río con puente, caminos, campamento, rueda de agua y ciervos. Aldea por pestañas, pasos guiados para empezar, botón atrás de Android y tocar fuera para cerrar paneles."
 }
