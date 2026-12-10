@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "build": 4,
+  "version": "1.0.5",
+  "build": 5,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": ["Especies de árboles con dureza: abedul, pino, roble y secuoya gigante", "El golpe depende de fuerza, herramienta y filo", "Tu héroe sube de nivel", "Nuevo oficio: afilador", "El juego queda fijo en vertical"]
+  "notes": ["Menú de madera nuevo", "Cielo, nubes, montañas y sombras", "Pasto, flores, piedras y arbustos", "Leñadores y brazo con hacha rediseñados", "Astillas, textos +madera +oro y metas de árboles"]
 }
