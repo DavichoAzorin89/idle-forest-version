@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "build": 7,
+  "version": "1.0.8",
+  "build": 8,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": ["Tu partida queda protegida con varias copias de respaldo", "Restaurar un código pide confirmación y se puede deshacer", "Barra superior que ya no se corta"]
+  "notes": ["Llega el aserradero: los troncos se convierten en tablas", "Almacén con límite, piedra de las rocas y nuevos oficios", "Bosque antiguo y profundo con árboles más duros", "Encargos cortos con premio", "La aldea ya no se queda parada"]
 }
