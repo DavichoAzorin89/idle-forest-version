@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "build": 6,
+  "version": "1.0.7",
+  "build": 7,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": ["Menús nuevos con marco de madera y tarjetas de pergamino", "Retratos de cada aldeano", "Crónica con íconos", "Ventanas de bienvenida y aviso rediseñadas"]
+  "notes": ["Tu partida queda protegida con varias copias de respaldo", "Restaurar un código pide confirmación y se puede deshacer", "Barra superior que ya no se corta"]
 }
