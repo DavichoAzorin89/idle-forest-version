@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "build": 3,
+  "version": "1.0.4",
+  "build": 4,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": ["Nueva portada al abrir el juego", "Ícono nuevo en el escritorio", "Música de fondo con trabajo a lo lejos", "Los aldeanos suben de nivel más lento"]
+  "notes": ["Especies de árboles con dureza: abedul, pino, roble y secuoya gigante", "El golpe depende de fuerza, herramienta y filo", "Tu héroe sube de nivel", "Nuevo oficio: afilador", "El juego queda fijo en vertical"]
 }
