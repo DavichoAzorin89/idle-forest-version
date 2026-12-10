@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "build": 5,
+  "version": "1.0.6",
+  "build": 6,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": ["Menú de madera nuevo", "Cielo, nubes, montañas y sombras", "Pasto, flores, piedras y arbustos", "Leñadores y brazo con hacha rediseñados", "Astillas, textos +madera +oro y metas de árboles"]
+  "notes": ["Menús nuevos con marco de madera y tarjetas de pergamino", "Retratos de cada aldeano", "Crónica con íconos", "Ventanas de bienvenida y aviso rediseñadas"]
 }
