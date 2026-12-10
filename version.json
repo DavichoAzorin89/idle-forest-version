@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "build": 2,
+  "version": "1.0.3",
+  "build": 3,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": ["Aviso de actualización al abrir el juego", "Botón para buscar actualizaciones en Ajustes"]
+  "notes": ["Nueva portada al abrir el juego", "Ícono nuevo en el escritorio", "Música de fondo con trabajo a lo lejos", "Los aldeanos suben de nivel más lento"]
 }
