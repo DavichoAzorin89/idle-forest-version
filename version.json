@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9",
-  "build": 9,
+  "version": "1.0.10",
+  "build": 10,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Río con puente, caminos, campamento, rueda de agua y ciervos. Aldea por pestañas, pasos guiados para empezar, botón atrás de Android y tocar fuera para cerrar paneles."
+  "notes": "Bosque cerrado: no se puede pasar sin talar. El río, el puente viejo y un campamento abandonado se descubren abriendo el bosque. Matorral entre los árboles, niebla a lo lejos y rumor del río."
 }
