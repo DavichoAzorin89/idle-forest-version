@@ -1,7 +1,12 @@
 {
-  "version": "1.0.29",
-  "build": 29,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.29.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.29.apk",
-  "notes": ["Ruinas de los Antiguos escondidas en el bosque: cofres con tesoros, reliquias y la historia del valle.", "Enciclopedia en la Crónica: árboles, animales, fieras, vetas, lugares, reliquias e historia."]
+ "version": "1.0.30",
+ "build": 30,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.30.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.30.apk",
+ "notes": [
+  "Cada aldeano tiene nivel propio en cada oficio; al cambiarlo no pierde lo aprendido",
+  "Rangos cada 5 niveles: Oficial, Maestro, Gran maestro y Leyenda, con saltos de rendimiento",
+  "Subir de nivel cuesta menos al principio",
+  "El héroe gana un punto por nivel para Tala, Combate, Caza o Exploración"
+ ]
 }
