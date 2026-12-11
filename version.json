@@ -1,12 +1,13 @@
 {
- "version": "1.0.31",
- "build": 31,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.31.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.31.apk",
+ "version": "1.0.32",
+ "build": 32,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.32.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.32.apk",
  "notes": [
-  "Subir de nivel se nota: brillo, sonido y aviso; cada rango da un pañuelo de color y la Leyenda brilla",
-  "Cada rango da una habilidad: caminar más rápido, sacar el doble, esquivar ataques",
-  "El héroe desbloquea acciones con 5 y 10 puntos: golpe fuerte, derribo, barrido, aturdir, flecha doble, rastreo, brújula",
-  "El héroe camina más rápido y puede correr empujando el control hasta el borde"
+  "Escuela y tecnologías: descubre avances por eras en Crónica → Saber",
+  "Libro de recetas: toca un material para ver de dónde sale y para qué sirve",
+  "Las aldeanas tienen pelo largo y trenza",
+  "Vista aérea: giro invertido (se puede cambiar en Ajustes)",
+  "Los tocones se hunden mucho antes"
  ]
 }
