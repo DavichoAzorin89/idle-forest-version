@@ -1,6 +1,6 @@
 {
-  "version": "1.0.13",
-  "build": 13,
+  "version": "1.0.14",
+  "build": 14,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Aldeanos con órdenes: tócalo en la vista aérea y luego toca un árbol. Nacen en la nueva casa central y llegan sin tarea. Dejan la madera en el lugar más cercano. Botón «Sin tarea» para encontrar a los desocupados."
+  "notes": "Granjas: se siembran con tablas en terreno despejado y un granjero da comida. Los aldeanos ahora se forman con comida. La granja sube de nivel para rendir más."
 }
