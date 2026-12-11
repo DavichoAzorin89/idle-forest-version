@@ -1,12 +1,12 @@
 {
- "version": "1.0.30",
- "build": 30,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.30.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.30.apk",
+ "version": "1.0.31",
+ "build": 31,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.31.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.31.apk",
  "notes": [
-  "Cada aldeano tiene nivel propio en cada oficio; al cambiarlo no pierde lo aprendido",
-  "Rangos cada 5 niveles: Oficial, Maestro, Gran maestro y Leyenda, con saltos de rendimiento",
-  "Subir de nivel cuesta menos al principio",
-  "El héroe gana un punto por nivel para Tala, Combate, Caza o Exploración"
+  "Subir de nivel se nota: brillo, sonido y aviso; cada rango da un pañuelo de color y la Leyenda brilla",
+  "Cada rango da una habilidad: caminar más rápido, sacar el doble, esquivar ataques",
+  "El héroe desbloquea acciones con 5 y 10 puntos: golpe fuerte, derribo, barrido, aturdir, flecha doble, rastreo, brújula",
+  "El héroe camina más rápido y puede correr empujando el control hasta el borde"
  ]
 }
