@@ -1,6 +1,6 @@
 {
-  "version": "1.0.20",
-  "build": 20,
+  "version": "1.0.21",
+  "build": 21,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Construcción por obras: lo que construyes queda como obra con andamio y la levantan constructores. Toca un aldeano y luego la obra para mandarlo."
+  "notes": "Día y noche: amanecer y atardecer dorados, noches con estrellas, luna y ventanas encendidas, y música nocturna propia. Se puede apagar en Ajustes."
 }
