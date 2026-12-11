@@ -1,6 +1,6 @@
 {
-  "version": "1.0.25",
-  "build": 25,
+  "version": "1.0.26",
+  "build": 26,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Equipo persona por persona: cada aldeano tiene su propia hacha y su propio transporte, y se mejoran de a uno. Nadie pierde lo que ya tenía."
+  "notes": "Vista aérea: un dedo gira la cámara, dos dedos mueven el mapa y pellizcar acerca o aleja. El juego anda más fluido: ajusta solo la resolución y dibuja menos cosas que no se ven."
 }
