@@ -1,6 +1,6 @@
 {
-  "version": "1.0.17",
-  "build": 17,
+  "version": "1.0.18",
+  "build": 18,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Molino, panadería y carpintería. Las granjas pueden sembrar lino (fibras). Encarga cuerda, vigas y puentes, y tiende puentes nuevos sobre el río."
+  "notes": "La pestaña Construir ahora está ordenada en grupos plegables: comida, materiales, madera y puentes, metal y aldea."
 }
