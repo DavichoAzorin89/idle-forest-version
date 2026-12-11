@@ -1,10 +1,13 @@
 {
- "version": "1.0.36",
- "build": 36,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.36.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.36.apk",
+ "version": "1.0.38",
+ "build": 38,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.38.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.38.apk",
  "notes": [
-  "Tocar el aserradero, un taller, una granja o un punto abre su ficha en Aldea",
-  "Con un aldeano seleccionado, tocar el aserradero lo pone a trabajar ahí"
+  "Nueva interfaz: menú abajo con Héroe, Aldeanos, Construir, Saber y Diario",
+  "Ficha de cada aldeano: rango, equipo, rendimiento y oficios; lista con filtros",
+  "Ficha del héroe con su equipo, habilidades y estadísticas",
+  "Construir en mosaico por categorías",
+  "En la vista aérea el héroe ahora mueve el hacha al talar"
  ]
 }
