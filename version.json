@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
-  "build": 11,
+  "version": "1.0.13",
+  "build": 13,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Minimapa con lo descubierto y marcas propias (toca el minimapa). Los tocones se hunden solos al cabo de unos minutos. Hallazgos: río, puente viejo y campamento abandonado."
+  "notes": "Aldeanos con órdenes: tócalo en la vista aérea y luego toca un árbol. Nacen en la nueva casa central y llegan sin tarea. Dejan la madera en el lugar más cercano. Botón «Sin tarea» para encontrar a los desocupados."
 }
