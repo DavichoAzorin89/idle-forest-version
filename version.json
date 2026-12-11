@@ -1,6 +1,6 @@
 {
-  "version": "1.0.19",
-  "build": 19,
+  "version": "1.0.20",
+  "build": 20,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Música de fondo nueva (Morning in the Glade) con volumen ajustable en Ajustes. La pestaña Construir ahora está en grupos plegables."
+  "notes": "Construcción por obras: lo que construyes queda como obra con andamio y la levantan constructores. Toca un aldeano y luego la obra para mandarlo."
 }
