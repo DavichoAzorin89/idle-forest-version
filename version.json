@@ -1,11 +1,12 @@
 {
- "version": "1.0.40",
- "build": 40,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.40.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.40.apk",
+ "version": "1.0.41",
+ "build": 41,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.41.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.41.apk",
  "notes": [
-  "Ya puedes entrar a la casa central: acércate a la puerta en la vista del héroe y toca Entrar",
-  "Adentro hay chimenea, sillones, mesa, repisas y una gata durmiendo",
-  "Siéntate junto al fuego y tómate un cafecito: tu héroe queda descansado (+10 % de golpe por 5 minutos)"
+  "Casas: cada una suma cupo para más aldeanos, se amplían y se puede entrar en la vista del héroe",
+  "Editor de ciudad (Construir › Aldea y casas): caminos que aceleran, cercos, faroles, bancas, pozo y fuente",
+  "Minimapa nuevo tipo brújula, con + y −; al tocarlo se abre tu planeta y puedes bajar hasta tu aldea",
+  "Toca a un aldeano en la vista del héroe y te cuenta lo que ha vivido"
  ]
 }
