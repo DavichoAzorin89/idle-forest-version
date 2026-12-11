@@ -1,13 +1,11 @@
 {
- "version": "1.0.38",
- "build": 38,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.38.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.38.apk",
+ "version": "1.0.39",
+ "build": 39,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.39.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.39.apk",
  "notes": [
-  "Nueva interfaz: menú abajo con Héroe, Aldeanos, Construir, Saber y Diario",
-  "Ficha de cada aldeano: rango, equipo, rendimiento y oficios; lista con filtros",
-  "Ficha del héroe con su equipo, habilidades y estadísticas",
-  "Construir en mosaico por categorías",
-  "En la vista aérea el héroe ahora mueve el hacha al talar"
+  "Construir: mosaico con todos los edificios (en gris los que faltan descubrir); eliges el lugar en el mapa y confirmas",
+  "Cada edificio tiene su ficha propia: foto, quién trabaja, cuánto produce por hora y sus mejoras",
+  "Los aldeanos tienen su retrato 3D en la lista y en su ficha"
  ]
 }
