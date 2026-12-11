@@ -1,6 +1,7 @@
 {
-  "version": "1.0.26",
-  "build": 26,
-  "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Vista aérea: un dedo gira la cámara, dos dedos mueven el mapa y pellizcar acerca o aleja. El juego anda más fluido: ajusta solo la resolución y dibuja menos cosas que no se ven."
+  "version": "1.0.27",
+  "build": 27,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.27.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.27.apk",
+  "notes": ["Botón Actualizar: desde ahora la versión nueva se descarga dentro del juego y se abre el instalador."]
 }
