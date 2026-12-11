@@ -1,6 +1,6 @@
 {
-  "version": "1.0.23",
-  "build": 23,
+  "version": "1.0.25",
+  "build": 25,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Noches con zombies: antorchas, guardias con lanza, heridos y hospital. Caza con arco (carne y cuero), pesca en la orilla, muelle y ahumadero. Día y noche de 8 minutos cada uno."
+  "notes": "Equipo persona por persona: cada aldeano tiene su propia hacha y su propio transporte, y se mejoran de a uno. Nadie pierde lo que ya tenía."
 }
