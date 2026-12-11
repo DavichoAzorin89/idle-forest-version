@@ -1,13 +1,12 @@
 {
- "version": "1.0.32",
- "build": 32,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.32.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.32.apk",
+ "version": "1.0.33",
+ "build": 33,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.33.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.33.apk",
  "notes": [
-  "Escuela y tecnologías: descubre avances por eras en Crónica → Saber",
-  "Libro de recetas: toca un material para ver de dónde sale y para qué sirve",
-  "Las aldeanas tienen pelo largo y trenza",
-  "Vista aérea: giro invertido (se puede cambiar en Ajustes)",
-  "Los tocones se hunden mucho antes"
+  "Los leñadores ya no se quedan parados: siguen con el árbol más cercano, aunque sea duro para su hacha",
+  "Elegir «Leñador» a un aldeano sin tarea lo pone a talar",
+  "Tocar el suelo junto a un árbol lo manda a talarlo",
+  "Mineros cambian solos a otra veta; constructores vuelven a talar al terminar"
  ]
 }
