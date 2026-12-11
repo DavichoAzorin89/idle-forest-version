@@ -1,6 +1,6 @@
 {
-  "version": "1.0.14",
-  "build": 14,
+  "version": "1.0.15",
+  "build": 15,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Granjas: se siembran con tablas en terreno despejado y un granjero da comida. Los aldeanos ahora se forman con comida. La granja sube de nivel para rendir más."
+  "notes": "Arcilla en la orilla del río, carbonera y horno de ladrillos. Las mejoras altas piden ladrillos. Cada oficio con su propia animación. Toca la fila de recursos para ver la bodega."
 }
