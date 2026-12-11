@@ -1,12 +1,12 @@
 {
- "version": "1.0.33",
- "build": 33,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.33.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.33.apk",
+ "version": "1.0.34",
+ "build": 34,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.34.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.34.apk",
  "notes": [
-  "Los leñadores ya no se quedan parados: siguen con el árbol más cercano, aunque sea duro para su hacha",
-  "Elegir «Leñador» a un aldeano sin tarea lo pone a talar",
-  "Tocar el suelo junto a un árbol lo manda a talarlo",
-  "Mineros cambian solos a otra veta; constructores vuelven a talar al terminar"
+  "Vista aérea: tocar a tu héroe suelta al aldeano seleccionado (ya no camina hasta ahí)",
+  "Tocar de nuevo al aldeano seleccionado lo suelta",
+  "La casa central siempre abre la aldea",
+  "Aviso cuando un enemigo está fuera del alcance del arco"
  ]
 }
