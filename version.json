@@ -1,6 +1,6 @@
 {
-  "version": "1.0.16",
-  "build": 16,
+  "version": "1.0.17",
+  "build": 17,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Vetas de cobre, estaño y hierro que aparecen al talar. Minero, fundición y herrería: las hachas de metal ahora se forjan con lingotes."
+  "notes": "Molino, panadería y carpintería. Las granjas pueden sembrar lino (fibras). Encarga cuerda, vigas y puentes, y tiende puentes nuevos sobre el río."
 }
