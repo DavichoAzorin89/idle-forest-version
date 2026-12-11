@@ -1,13 +1,10 @@
 {
- "version": "1.0.35",
- "build": 35,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.35.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.35.apk",
+ "version": "1.0.36",
+ "build": 36,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.36.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.36.apk",
  "notes": [
-  "Los aldeanos ya no atraviesan el bosque ni el río: si no hay camino, te avisa",
-  "Los heridos van solos al hospital cuando hay cama; sin hospital se recuperan en 5 minutos",
-  "Con el almacén lleno el héroe no bota el árbol (no se pierden troncos); el daño a medio talar se guarda",
-  "Las aldeanas aparecen en femenino (Leñadora, Maestra, herida)",
-  "Más fluido y gasta menos batería; mejor en horizontal"
+  "Tocar el aserradero, un taller, una granja o un punto abre su ficha en Aldea",
+  "Con un aldeano seleccionado, tocar el aserradero lo pone a trabajar ahí"
  ]
 }
