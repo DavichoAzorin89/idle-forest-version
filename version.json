@@ -1,6 +1,6 @@
 {
-  "version": "1.0.21",
-  "build": 21,
+  "version": "1.0.22",
+  "build": 22,
   "url": "https://github.com/DavichoAzorin89/idle-forest/releases/latest",
-  "notes": "Día y noche: amanecer y atardecer dorados, noches con estrellas, luna y ventanas encendidas, y música nocturna propia. Se puede apagar en Ajustes."
+  "notes": "Mercado y caravanas: restaura el campamento como puesto de comercio, construye un mercado y pon un arriero. Su carreta de bueyes lleva lo que sobra y vuelve con oro."
 }
