@@ -1,13 +1,11 @@
 {
- "version": "1.0.44",
- "build": 44,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.44.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.44.apk",
+ "version": "1.0.45",
+ "build": 45,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.45.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.45.apk",
  "notes": [
-  "Ahora sí gira a horizontal (si tienes la rotación automática activada)",
-  "Tercera persona: botón en Héroe y en Ajustes",
-  "Las mejoras de edificios toman tiempo (20 min, 2 h, 8 h, 20 h…); los niveles de aldeanos y los estudios, también. Se pueden terminar ya con oro",
-  "Hordas de zombies cada noche, cada vez más grandes: construye torres de arqueros y murallas (Construir › Defensa)",
-  "Botón «Partir un juego nuevo» en Ajustes (la partida anterior queda guardada)"
+  "Las torres cambian de aspecto al subir de nivel: troncos, piedra, techo, braseros y fortaleza",
+  "Al tocar una torre se ve su alcance con un círculo punteado que gira (azul: lo que alcanzará con la mejora)",
+  "La ficha de la torre muestra alcance, daño y flechas por segundo, ahora y en el próximo nivel"
  ]
 }
