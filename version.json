@@ -1,11 +1,10 @@
 {
- "version": "1.0.45",
- "build": 45,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.45.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.45.apk",
+ "version": "1.0.46",
+ "build": 46,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.46.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.46.apk",
  "notes": [
-  "Las torres cambian de aspecto al subir de nivel: troncos, piedra, techo, braseros y fortaleza",
-  "Al tocar una torre se ve su alcance con un círculo punteado que gira (azul: lo que alcanzará con la mejora)",
-  "La ficha de la torre muestra alcance, daño y flechas por segundo, ahora y en el próximo nivel"
+  "Mejoras chicas para cada torre, con oro: cadencia (×1,1, ×1,2…), alcance, puntas de hierro (daño) y flecha doble",
+  "Cada nivel de la torre permite 2 compras más de cada mejora (hasta 10)"
  ]
 }
