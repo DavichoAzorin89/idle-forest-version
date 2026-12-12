@@ -1,11 +1,12 @@
 {
- "version": "1.0.51",
- "build": 51,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.51.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.51.apk",
+ "version": "1.0.52",
+ "build": 52,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.52.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.52.apk",
  "notes": [
-  "Menú inicial después de la portada, con un árbol milenario que gira entre la neblina.",
-  "Desde el menú: Jugar, entrar directo al Gimnasio de los fieles, Partida (respaldo y juego nuevo) y Ajustes.",
-  "En Diario › Ajustes hay un botón para volver al menú inicial."
+  "Nuevo gimnasio de los fieles: un dojo que recorres en primera o tercera persona, desde el menú inicial.",
+  "Sensei vestido de karateca, tatami, sacos, muñeco de madera, pesas y cintas de trotar.",
+  "Acércate a una zona para elegir qué fiel entrena; los demás esperan sentados en sus cojines.",
+  "En el juego, el gimnasio ahora es solo el edificio que abre el dojo."
  ]
 }
