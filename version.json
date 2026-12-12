@@ -1,12 +1,11 @@
 {
- "version": "1.0.41",
- "build": 41,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.41.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.41.apk",
+ "version": "1.0.42",
+ "build": 42,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.42.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.42.apk",
  "notes": [
-  "Casas: cada una suma cupo para más aldeanos, se amplían y se puede entrar en la vista del héroe",
-  "Editor de ciudad (Construir › Aldea y casas): caminos que aceleran, cercos, faroles, bancas, pozo y fuente",
-  "Minimapa nuevo tipo brújula, con + y −; al tocarlo se abre tu planeta y puedes bajar hasta tu aldea",
-  "Toca a un aldeano en la vista del héroe y te cuenta lo que ha vivido"
+  "Los canteros pican las rocas del suelo y traen la piedra; puedes mandarlos a una roca tocándola",
+  "Al encontrar una veta te digo a cuántos metros y hacia dónde, la marco con una luz y puedes tocar «Ver dónde»",
+  "Nueva lista de vetas descubiertas en Construir › Metal y vetas"
  ]
 }
