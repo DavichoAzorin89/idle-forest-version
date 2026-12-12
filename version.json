@@ -1,11 +1,11 @@
 {
- "version": "1.0.42",
- "build": 42,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.42.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.42.apk",
+ "version": "1.0.43",
+ "build": 43,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.43.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.43.apk",
  "notes": [
-  "Los canteros pican las rocas del suelo y traen la piedra; puedes mandarlos a una roca tocándola",
-  "Al encontrar una veta te digo a cuántos metros y hacia dónde, la marco con una luz y puedes tocar «Ver dónde»",
-  "Nueva lista de vetas descubiertas en Construir › Metal y vetas"
+  "Vista en tercera persona: botón «3ª PERS.» junto a la cámara",
+  "En tercera persona el botón grande es SALTAR; en el aire, apriétalo otra vez para un doble salto con mortal",
+  "Para talar en tercera persona, toca el árbol"
  ]
 }
