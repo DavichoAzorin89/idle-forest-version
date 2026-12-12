@@ -1,9 +1,11 @@
 {
- "version": "1.0.50",
- "build": 50,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.50.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.50.apk",
+ "version": "1.0.51",
+ "build": 51,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.51.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.51.apk",
  "notes": [
-  "El círculo punteado del alcance de las torres ahora aparece solo al tocar una torre y se va al cerrar su barra o su ficha."
+  "Menú inicial después de la portada, con un árbol milenario que gira entre la neblina.",
+  "Desde el menú: Jugar, entrar directo al Gimnasio de los fieles, Partida (respaldo y juego nuevo) y Ajustes.",
+  "En Diario › Ajustes hay un botón para volver al menú inicial."
  ]
 }
