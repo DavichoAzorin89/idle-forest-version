@@ -1,12 +1,9 @@
 {
- "version": "1.0.49",
- "build": 49,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.49.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.49.apk",
+ "version": "1.0.50",
+ "build": 50,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.50.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.50.apk",
  "notes": [
-  "El arquero de la torre camina hasta la escalera, sube y dispara desde arriba.",
-  "Anillo de día y noche alrededor del minimapa: el sol o la luna avanzan y muestran cuánto falta.",
-  "El minimapa gira según hacia dónde miras (se puede apagar en Ajustes).",
-  "Zombies del bosque más resistentes y fieles con menos fuerza: las peleas duran más."
+  "El círculo punteado del alcance de las torres ahora aparece solo al tocar una torre y se va al cerrar su barra o su ficha."
  ]
 }
