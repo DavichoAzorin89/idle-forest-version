@@ -1,10 +1,14 @@
 {
- "version": "1.0.46",
- "build": 46,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.46.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.46.apk",
+ "version": "1.0.47",
+ "build": 47,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.47.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.47.apk",
  "notes": [
-  "Mejoras chicas para cada torre, con oro: cadencia (×1,1, ×1,2…), alcance, puntas de hierro (daño) y flecha doble",
-  "Cada nivel de la torre permite 2 compras más de cada mejora (hasta 10)"
+  "Tu héroe camina entre los árboles: mientras más lejos de la casa central, más monstruos (zombie, corredor, bruto y coloso), de día y de noche",
+  "Tu héroe tiene vida; si cae, despierta en la casa central",
+  "Mina infinita junto a la casa central: tócala para picar, o manda un aldeano",
+  "El héroe también construye: acércate a una obra y golpea, o tócala",
+  "Cuartel: forma uno a uno a tus 7 fieles (2 guerreros, 2 arqueros, 1 sanadora, 2 magos) que te siguen y pelean contigo",
+  "Equipo para los fieles en la herrería (yelmo, armadura, calzado) y gimnasio para entrenar fuerza, defensa o velocidad"
  ]
 }
