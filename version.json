@@ -1,11 +1,13 @@
 {
- "version": "1.0.43",
- "build": 43,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.43.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.43.apk",
+ "version": "1.0.44",
+ "build": 44,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.44.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.44.apk",
  "notes": [
-  "Vista en tercera persona: botón «3ª PERS.» junto a la cámara",
-  "En tercera persona el botón grande es SALTAR; en el aire, apriétalo otra vez para un doble salto con mortal",
-  "Para talar en tercera persona, toca el árbol"
+  "Ahora sí gira a horizontal (si tienes la rotación automática activada)",
+  "Tercera persona: botón en Héroe y en Ajustes",
+  "Las mejoras de edificios toman tiempo (20 min, 2 h, 8 h, 20 h…); los niveles de aldeanos y los estudios, también. Se pueden terminar ya con oro",
+  "Hordas de zombies cada noche, cada vez más grandes: construye torres de arqueros y murallas (Construir › Defensa)",
+  "Botón «Partir un juego nuevo» en Ajustes (la partida anterior queda guardada)"
  ]
 }
