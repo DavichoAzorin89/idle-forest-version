@@ -1,14 +1,12 @@
 {
- "version": "1.0.47",
- "build": 47,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.47.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.47.apk",
+ "version": "1.0.48",
+ "build": 48,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.48.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.48.apk",
  "notes": [
-  "Tu héroe camina entre los árboles: mientras más lejos de la casa central, más monstruos (zombie, corredor, bruto y coloso), de día y de noche",
-  "Tu héroe tiene vida; si cae, despierta en la casa central",
-  "Mina infinita junto a la casa central: tócala para picar, o manda un aldeano",
-  "El héroe también construye: acércate a una obra y golpea, o tócala",
-  "Cuartel: forma uno a uno a tus 7 fieles (2 guerreros, 2 arqueros, 1 sanadora, 2 magos) que te siguen y pelean contigo",
-  "Equipo para los fieles en la herrería (yelmo, armadura, calzado) y gimnasio para entrenar fuerza, defensa o velocidad"
+  "Asentamientos: construye una «Plaza del asentamiento» a más de 70 m de la casa central (menú Construir › Asentamientos y caravanas).",
+  "Los aldeanos que trabajan cerca dejan en la plaza troncos, piedra y minerales.",
+  "Una carreta los lleva a la casa central y paga oro por viaje, pero solo por un camino empedrado continuo hecho con el editor.",
+  "En el camino los monstruos atacan la carreta: si la destruyen se pierde la carga. Protégelo con torres y murallas."
  ]
 }
