@@ -1,10 +1,11 @@
 {
-  "version": "1.0.61",
-  "build": 61,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.61.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.61.apk",
+  "version": "1.0.62",
+  "build": 62,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.62.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.62.apk",
   "notes": [
-    "El héroe trepa las laderas empinadas, como en Assassin's Creed, y sus fieles lo siguen trepando.",
-    "Fuera del juego la aldea junta recursos al 50 %, y ya no tala árboles del bosque: solo caen con el juego abierto."
+    "Montañas más orgánicas: suelo suave y redondeado, sin triángulos que faltan, y cordilleras de fondo sin pirámides.",
+    "El héroe trepa cualquier pared, incluso a 90°.",
+    "Si saltas desde lo alto, abre unas alas y planea; con el control giras y aceleras."
   ]
 }
