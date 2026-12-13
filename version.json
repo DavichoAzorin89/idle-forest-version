@@ -1,12 +1,10 @@
 {
-  "version": "1.0.60",
-  "build": 60,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.60.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.60.apk",
+  "version": "1.0.61",
+  "build": 61,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.61.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.61.apk",
   "notes": [
-    "El suelo ahora sube y baja de verdad: lomas suaves fuera del pueblo y cerros con faldas que se pueden escalar.",
-    "El Cerro del Alba al este: sube por sus laderas; las paredes muy empinadas no se pueden trepar.",
-    "La cueva, el lago y la cascada quedan sobre el terreno real, y el minimapa muestra las alturas.",
-    "El pueblo y sus alrededores siguen planos. Para construir lejos hace falta un terreno parejo."
+    "El héroe trepa las laderas empinadas, como en Assassin's Creed, y sus fieles lo siguen trepando.",
+    "Fuera del juego la aldea junta recursos al 50 %, y ya no tala árboles del bosque: solo caen con el juego abierto."
   ]
 }
