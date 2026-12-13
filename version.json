@@ -1,10 +1,12 @@
 {
- "version": "1.0.56",
- "build": 56,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.56.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.56.apk",
+ "version": "1.0.57",
+ "build": 57,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.57.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.57.apk",
  "notes": [
-  "Al construir, pon el dedo sobre el edificio y arrástralo: se mueve casilla por casilla.",
-  "Si lo llevas al borde de la pantalla, el mapa se corre para seguirte."
+  "El mundo tiene relieve: cerros y riscos de roca que no se cruzan. Desde el claro se ve el Cerro del Alba, al este.",
+  "Cañones con un pasillo estrecho y unas ruinas con cofre al fondo.",
+  "Cuevas con vetas ricas (el triple de mineral), lagos de montaña con cascada y cordillera nevada en el horizonte.",
+  "Si tu partida ya tenía construcciones donde iría un cerro, ese cerro no aparece."
  ]
 }
