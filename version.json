@@ -1,11 +1,11 @@
 {
- "version": "1.0.53",
- "build": 53,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.53.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.53.apk",
+ "version": "1.0.54",
+ "build": 54,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.54.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.54.apk",
  "notes": [
-  "El héroe estrena chaleco de cuero, capa verde con capucha, cinturón con herramientas, hombrera y brazales.",
-  "Los fieles visten según su clase: guerrero con tabardo y hombreras, arquero con capucha y carcaj, mago con túnica y sombrero adornado, sanador con hábito blanco.",
-  "Todos tienen cara con ojos, cejas y nariz, y los fieles hombres ahora tienen pelo."
+  "El mortal del doble salto ahora va hacia adelante.",
+  "Al tomar café, la taza se inclina hacia la cara del héroe.",
+  "Las casas y edificios ya no se pueden atravesar: para entrar hay que usar la puerta."
  ]
 }
