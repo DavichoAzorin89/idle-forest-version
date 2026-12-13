@@ -1,11 +1,12 @@
 {
- "version": "1.0.59",
- "build": 59,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.59.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.59.apk",
- "notes": [
-  "Los cerros son mucho más altos y el Cerro del Alba queda más cerca del claro, al este.",
-  "La partida nueva parte mirando hacia el cerro, y al empezar sale un aviso con su ubicación.",
-  "Hay macizos y cañones también cerca del pueblo, no solo lejos."
- ]
+  "version": "1.0.60",
+  "build": 60,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.60.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.60.apk",
+  "notes": [
+    "El suelo ahora sube y baja de verdad: lomas suaves fuera del pueblo y cerros con faldas que se pueden escalar.",
+    "El Cerro del Alba al este: sube por sus laderas; las paredes muy empinadas no se pueden trepar.",
+    "La cueva, el lago y la cascada quedan sobre el terreno real, y el minimapa muestra las alturas.",
+    "El pueblo y sus alrededores siguen planos. Para construir lejos hace falta un terreno parejo."
+  ]
 }
