@@ -1,10 +1,11 @@
 {
- "version": "1.0.58",
- "build": 58,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.58.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.58.apk",
+ "version": "1.0.59",
+ "build": 59,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.59.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.59.apk",
  "notes": [
-  "El río y el puente se ven a la vista: ya no los tapan los árboles, igual que en el minimapa.",
-  "Los árboles solo están donde no hay agua. El río, el puente y las cuevas se descubren al acercarte."
+  "Los cerros son mucho más altos y el Cerro del Alba queda más cerca del claro, al este.",
+  "La partida nueva parte mirando hacia el cerro, y al empezar sale un aviso con su ubicación.",
+  "Hay macizos y cañones también cerca del pueblo, no solo lejos."
  ]
 }
