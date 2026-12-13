@@ -1,12 +1,11 @@
 {
- "version": "1.0.52",
- "build": 52,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.52.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.52.apk",
+ "version": "1.0.53",
+ "build": 53,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.53.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.53.apk",
  "notes": [
-  "Nuevo gimnasio de los fieles: un dojo que recorres en primera o tercera persona, desde el menú inicial.",
-  "Sensei vestido de karateca, tatami, sacos, muñeco de madera, pesas y cintas de trotar.",
-  "Acércate a una zona para elegir qué fiel entrena; los demás esperan sentados en sus cojines.",
-  "En el juego, el gimnasio ahora es solo el edificio que abre el dojo."
+  "El héroe estrena chaleco de cuero, capa verde con capucha, cinturón con herramientas, hombrera y brazales.",
+  "Los fieles visten según su clase: guerrero con tabardo y hombreras, arquero con capucha y carcaj, mago con túnica y sombrero adornado, sanador con hábito blanco.",
+  "Todos tienen cara con ojos, cejas y nariz, y los fieles hombres ahora tienen pelo."
  ]
 }
