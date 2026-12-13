@@ -1,11 +1,12 @@
 {
- "version": "1.0.54",
- "build": 54,
- "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.54.apk",
- "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.54.apk",
+ "version": "1.0.55",
+ "build": 55,
+ "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.55.apk",
+ "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.55.apk",
  "notes": [
-  "El mortal del doble salto ahora va hacia adelante.",
-  "Al tomar café, la taza se inclina hacia la cara del héroe.",
-  "Las casas y edificios ya no se pueden atravesar: para entrar hay que usar la puerta."
+  "Un juego nuevo parte con una cerca rústica con portón alrededor del pueblo: la primera defensa contra las hordas.",
+  "Cada tramo de la cerca tiene su resistencia y se mejora por separado hasta el nivel 5; cada nivel se ve distinto. Tócalo para mejorarlo o repararlo.",
+  "En el editor de ciudad hay Cerca y Portón nuevos (parten en nivel 1). El portón se abre solo cuando te acercas.",
+  "Los zombies solo aparecen de noche y tienen bastante más vida."
  ]
 }
