@@ -1,11 +1,10 @@
 {
-  "version": "1.0.62",
-  "build": 62,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.62.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.62.apk",
+  "version": "1.0.63",
+  "build": 63,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.63.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.63.apk",
   "notes": [
-    "Montañas más orgánicas: suelo suave y redondeado, sin triángulos que faltan, y cordilleras de fondo sin pirámides.",
-    "El héroe trepa cualquier pared, incluso a 90°.",
-    "Si saltas desde lo alto, abre unas alas y planea; con el control giras y aceleras."
+    "De noche el héroe ilumina a su alrededor con una luz cálida y titilante, como una antorcha.",
+    "El portón de la cerca ahora es rojo con una viga dorada y un farol que se enciende de noche, para encontrarlo fácil."
   ]
 }
