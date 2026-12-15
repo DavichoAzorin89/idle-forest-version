@@ -1,10 +1,10 @@
 {
-  "version": "1.0.65",
-  "build": 65,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.65.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.65.apk",
+  "version": "1.0.66",
+  "build": 66,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.66.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.66.apk",
   "notes": [
-    "Arreglo: los zombis que aparecen de noche ahora atacan la cerca y el portón en vez de atravesarlos.",
-    "Las fieras (lobos, osos) ya no pasan por la cerca: se dan la vuelta."
+    "Los zombis son más duros: más vida, y las hordas crecen con cada noche.",
+    "Nuevos logros de defensa con premio en oro: bajas, hordas repelidas, brutos y colosos."
   ]
 }
