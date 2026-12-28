@@ -1,11 +1,11 @@
 {
-  "version": "1.0.67",
-  "build": 67,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.67.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.67.apk",
+  "version": "1.0.68",
+  "build": 68,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.68.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.68.apk",
   "notes": [
-    "Menos pantalla tapada: joystick y botón de talar más chicos y translúcidos, y panel de arriba más compacto.",
-    "El menú de abajo se esconde mientras te mueves o talas, y vuelve solo.",
-    "Nuevo botón del ojo para esconder todos los paneles (pantalla limpia)."
+    "Inicio mejorado: la partida nueva siempre empieza de día y mirando un árbol, con una bienvenida más clara.",
+    "Los primeros encargos pagan más, y hay un nuevo encargo: subir al Cerro del Alba y entrar a la cueva.",
+    "El aserradero nivel 1 es más rápido, así que no se llena la reserva de troncos sin tablas."
   ]
 }
