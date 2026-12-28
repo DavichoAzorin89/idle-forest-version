@@ -1,10 +1,11 @@
 {
-  "version": "1.0.66",
-  "build": 66,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.66.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.66.apk",
+  "version": "1.0.67",
+  "build": 67,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.67.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.67.apk",
   "notes": [
-    "Los zombis son más duros: más vida, y las hordas crecen con cada noche.",
-    "Nuevos logros de defensa con premio en oro: bajas, hordas repelidas, brutos y colosos."
+    "Menos pantalla tapada: joystick y botón de talar más chicos y translúcidos, y panel de arriba más compacto.",
+    "El menú de abajo se esconde mientras te mueves o talas, y vuelve solo.",
+    "Nuevo botón del ojo para esconder todos los paneles (pantalla limpia)."
   ]
 }
