@@ -1,12 +1,10 @@
 {
-  "version": "1.0.70",
-  "build": 70,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.70.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.70.apk",
+  "version": "1.0.71",
+  "build": 71,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.71.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.71.apk",
   "notes": [
-    "Guion de los primeros minutos: avisos y premios en los primeros hitos.",
-    "Al caer la primera noche, dos zombis exploradores cruzan la Puerta del Este; repélelos y gana un logro.",
-    "Más jugo: la cámara tiembla y saltan chispas cuando cae un árbol.",
-    "Ajustes: nuevo registro de hitos con el minuto de cada cosa, con botón para copiarlo."
+    "Ruinas misteriosas en los cerros de la Puerta del Este: un gran arco con runas que brillan, guardianes de piedra, dos atalayas caídas con brasero verde y un santuario en la cumbre.",
+    "El santuario guarda un cofre de los Antiguos: hay que subir el cerro para llegar."
   ]
 }
