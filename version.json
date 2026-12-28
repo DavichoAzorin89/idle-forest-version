@@ -1,11 +1,12 @@
 {
-  "version": "1.0.69",
-  "build": 69,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.69.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.69.apk",
+  "version": "1.0.70",
+  "build": 70,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.70.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.70.apk",
   "notes": [
-    "Nueva Puerta del Este: cerros al sur del Cerro del Alba forman un pasillo angosto.",
-    "Las hordas y los zombis de la noche entran solo por ese pasillo; defiende su salida hacia la casa central.",
-    "Más allá del pasillo, hacia el este, el bosque es zona peligrosa con zombis más duros, hasta de día."
+    "Guion de los primeros minutos: avisos y premios en los primeros hitos.",
+    "Al caer la primera noche, dos zombis exploradores cruzan la Puerta del Este; repélelos y gana un logro.",
+    "Más jugo: la cámara tiembla y saltan chispas cuando cae un árbol.",
+    "Ajustes: nuevo registro de hitos con el minuto de cada cosa, con botón para copiarlo."
   ]
 }
