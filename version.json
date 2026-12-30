@@ -1,10 +1,13 @@
 {
-  "version": "1.0.71",
-  "build": 71,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.71.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.71.apk",
+  "version": "1.0.72",
+  "build": 72,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.72.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.72.apk",
   "notes": [
-    "Ruinas misteriosas en los cerros de la Puerta del Este: un gran arco con runas que brillan, guardianes de piedra, dos atalayas caídas con brasero verde y un santuario en la cumbre.",
-    "El santuario guarda un cofre de los Antiguos: hay que subir el cerro para llegar."
+    "Los primeros árboles ahora son blandos: caen con pocos golpes.",
+    "La primera herramienta se hace con 5 tablas y 2 piedras; nada pide ya troncos sueltos.",
+    "Bosque menos denso y claros con flores, hongos, helechos y troncos caídos.",
+    "Más allá de la Puerta del Este empieza la tierra enemiga: árboles muertos, ceniza, espinas y huesos.",
+    "El arco de los Antiguos está despejado y de noche brilla."
   ]
 }
