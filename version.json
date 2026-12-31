@@ -1,12 +1,12 @@
 {
-  "version": "1.0.73",
-  "build": 73,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.73.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.73.apk",
+  "version": "1.0.74",
+  "build": 74,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.74.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.74.apk",
   "notes": [
-    "La tierra enemiga ahora es un desafío para más adelante: ve con al menos 5 fieles bien equipados.",
-    "Sus zombis son más duros y rápidos, te agarran y no se dejan interrumpir a golpes.",
-    "La ceniza frena tus pasos; cada fiel que te acompaña abre camino.",
-    "Aviso al acercarte a la frontera y nuevo logro por entrar de verdad."
+    "Los zombis ahora te descubren: vagan sin verte, clavan la mirada en ti y recién ahí atacan.",
+    "Siete personalidades: cojos, frenéticos, espasmódicos, acechadores, gritones, rastreros y embestidores.",
+    "Si llegas por la espalda y sin ruido, tardan más en notarte. Correr y talar los alerta.",
+    "Nuevos sonidos: jadeo al verte, grito que llama a otros y bramido antes de embestir."
   ]
 }
