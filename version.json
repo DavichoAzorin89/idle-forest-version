@@ -1,9 +1,10 @@
 {
-  "version": "1.0.77",
-  "build": 77,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.77.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.77.apk",
+  "version": "1.0.79",
+  "build": 79,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.79.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.79.apk",
   "notes": [
-    "La primera vez que aparece un zombi, la cámara se acerca hasta que te descubre. Se puede saltar con un toque."
+    "Los siete zombis tienen cuerpos nuevos: capucha cerrada, hombros y cuello unidos, manos con dedos y mandíbula que ya no se suelta.",
+    "El gritón ahora lanza aros completos al gritar."
   ]
 }
