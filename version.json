@@ -1,12 +1,12 @@
 {
-  "version": "1.0.75",
-  "build": 75,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.75.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.75.apk",
+  "version": "1.0.76",
+  "build": 76,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.76.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.76.apk",
   "notes": [
-    "Siete zombis distintos: cada personalidad tiene su propio cuerpo, ropa y manera de moverse.",
-    "El juego parte en vista aérea.",
-    "Nueva guía de inicio: un dedo te muestra dónde apretar, y un recorrido explica las ruinas y la tierra enemiga.",
-    "Tu leñador ahora busca el portón o el puente en vez de quedarse pegado en la cerca."
+    "La guía de inicio ahora te deja con la aldea andando: dos aldeanos, uno talando y otro de arquero en su torre.",
+    "Al final ves a tu arquero defender la aldea de un zombi explorador.",
+    "Las torres sin arquero tienen un botón directo para mandar a alguien arriba.",
+    "Terreno despejado junto al pueblo para la primera torre."
   ]
 }
