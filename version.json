@@ -1,11 +1,11 @@
 {
-  "version": "1.0.84",
-  "build": 84,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.84.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.84.apk",
+  "version": "1.0.85",
+  "build": 85,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.85.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.85.apk",
   "notes": [
-    "Toca a un enemigo y tu héroe va a atacarlo solo hasta vencerlo, o hasta que toques en otro lado.",
-    "Sobre el enemigo elegido aparece «Ataque» con su vida.",
-    "Arreglado: en la vista del héroe, tocar a un enemigo no hacía nada. Ahora funciona en 1ª y 3ª persona, también en los cerros."
+    "Tu héroe y los aldeanos se mueven de otra forma: doblan codos y rodillas, pisan de verdad y pasan con suavidad de una acción a otra.",
+    "Hachazos, picota, azadón, pala, lanza y arco se hacen con las dos manos y con todo el cuerpo. En la pelea los golpes van variando.",
+    "Cada aldeano tiene su propio ritmo y gestos, y ahora también tienen cara."
   ]
 }
