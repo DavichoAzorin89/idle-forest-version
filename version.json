@@ -1,10 +1,11 @@
 {
-  "version": "1.0.83",
-  "build": 83,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.83.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.83.apk",
+  "version": "1.0.84",
+  "build": 84,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.84.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.84.apk",
   "notes": [
-    "El Bosque Blanco ahora está en la tierra enemiga, pasando los cerros. Antes de los cerros, el bosque vuelve a ser seguro.",
-    "Ahí vive White. Si entras con fieles, también se pone más fuerte."
+    "Toca a un enemigo y tu héroe va a atacarlo solo hasta vencerlo, o hasta que toques en otro lado.",
+    "Sobre el enemigo elegido aparece «Ataque» con su vida.",
+    "Arreglado: en la vista del héroe, tocar a un enemigo no hacía nada. Ahora funciona en 1ª y 3ª persona, también en los cerros."
   ]
 }
