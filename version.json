@@ -1,11 +1,9 @@
 {
-  "version": "1.0.80",
-  "build": 80,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.80.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.80.apk",
+  "version": "1.0.81",
+  "build": 81,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.81.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.81.apk",
   "notes": [
-    "Los zombis se mueven de otra forma: pisan de verdad, cargan el peso y pelean sin pausas.",
-    "El rastrero corre en cuatro patas y se te cuelga de una pierna: salta, golpéalo o toca rápido la pantalla.",
-    "El embestidor da mangazos que te mandan volando y te levanta en un abrazo del oso."
+    "El zombi espasmódico se mueve como con mala señal: corre, se congela y de golpe aparece más cerca."
   ]
 }
