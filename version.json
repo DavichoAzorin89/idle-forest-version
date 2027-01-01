@@ -1,10 +1,10 @@
 {
-  "version": "1.0.82",
-  "build": 82,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.82.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.82.apk",
+  "version": "1.0.83",
+  "build": 83,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.83.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.83.apk",
   "notes": [
-    "Apareció el Bosque Blanco: árboles muertos entre la niebla, al noroeste, cruzando el río.",
-    "Alguien vive ahí. Se llama White. Si lo ves, corre hacia la luz."
+    "El Bosque Blanco ahora está en la tierra enemiga, pasando los cerros. Antes de los cerros, el bosque vuelve a ser seguro.",
+    "Ahí vive White. Si entras con fieles, también se pone más fuerte."
   ]
 }
