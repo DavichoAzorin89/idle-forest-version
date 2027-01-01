@@ -1,9 +1,10 @@
 {
-  "version": "1.0.81",
-  "build": 81,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.81.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.81.apk",
+  "version": "1.0.82",
+  "build": 82,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.82.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.82.apk",
   "notes": [
-    "El zombi espasmódico se mueve como con mala señal: corre, se congela y de golpe aparece más cerca."
+    "Apareció el Bosque Blanco: árboles muertos entre la niebla, al noroeste, cruzando el río.",
+    "Alguien vive ahí. Se llama White. Si lo ves, corre hacia la luz."
   ]
 }
