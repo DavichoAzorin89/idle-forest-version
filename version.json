@@ -1,11 +1,12 @@
 {
-  "version": "1.0.89",
-  "build": 89,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.89.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.89.apk",
+  "version": "1.0.90",
+  "build": 90,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.90.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.90.apk",
   "notes": [
-    "Nuevo objetivo: conquistar la tierra enemiga, dividida en 10 territorios.",
-    "Cada territorio tiene un nido con guardias. Si lo botas, la tierra sana, ahí no aparecen más zombis y las hordas se achican.",
-    "El mapa muestra qué territorios puedes atacar, y arriba ves cuántos llevas."
+    "El nido ahora solo abre el paso: los zombis siguen apareciendo.",
+    "Levanta refugios con torres, cerco y antorchas, y defiéndelos de los ataques.",
+    "Mejóralos con caravanas que salen de tu aldea: protégelas de las emboscadas.",
+    "Cada territorio es más grande y difícil que el anterior. El primero es un poco más fácil."
   ]
 }
