@@ -1,12 +1,12 @@
 {
-  "version": "1.0.92",
-  "build": 92,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.92.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.92.apk",
+  "version": "1.0.93",
+  "build": 93,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.93.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.93.apk",
   "notes": [
-    "Cada refugio tiene su propia bodega: en tierra enemiga todo se construye solo con lo que llega ahí.",
-    "Las caravanas van en cadena: de la aldea al primer refugio, del primero al segundo, y así.",
-    "Los refugios firmes pueden tener ruta automática para mantener llena su bodega.",
-    "Las zonas enemigas siguen los cerros y crecen siempre de una a la siguiente."
+    "Los zombis ya no esperan en fila: salen de guaridas y la zona se despierta mientras más te quedas.",
+    "Puedes tapar guaridas golpeándolas.",
+    "Recolectores en tus refugios: juntan hueso, resina y corazones de nido. Los zombis saldrán a cazarlos.",
+    "Arsenal de guerra en la aldea, púas y fuego negro en los refugios, y velos que romper desde la zona 4."
   ]
 }
