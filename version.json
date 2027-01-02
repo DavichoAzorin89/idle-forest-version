@@ -1,11 +1,12 @@
 {
-  "version": "1.0.86",
-  "build": 86,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.86.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.86.apk",
+  "version": "1.0.87",
+  "build": 87,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.87.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.87.apk",
   "notes": [
-    "Al tocar el minimapa ahora se abre un mapa grande de la zona. Desde ahí puedes pasar al planeta.",
-    "Arrastra para recorrerlo, acerca o aleja con los dedos y toca un punto para dejar una bandera.",
-    "Las lomas con bosque y la tierra enemiga se distinguen mejor, también en el minimapa."
+    "Una cordillera continua separa tu valle de la tierra enemiga. A pie solo se cruza por el Paso del Este; tu héroe puede escalarla.",
+    "La geografía ahora es más natural: la cordillera serpentea y los cerros se agrupan.",
+    "La guía de inicio ocupa una franja delgada abajo y ya no tapa a tu leñador.",
+    "El recorrido de la guía vuela más lento y muestra un mapita con el camino."
   ]
 }
