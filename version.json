@@ -1,12 +1,10 @@
 {
-  "version": "1.0.90",
-  "build": 90,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.90.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.90.apk",
+  "version": "1.0.91",
+  "build": 91,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.91.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.91.apk",
   "notes": [
-    "El nido ahora solo abre el paso: los zombis siguen apareciendo.",
-    "Levanta refugios con torres, cerco y antorchas, y defiéndelos de los ataques.",
-    "Mejóralos con caravanas que salen de tu aldea: protégelas de las emboscadas.",
-    "Cada territorio es más grande y difícil que el anterior. El primero es un poco más fácil."
+    "En tierra enemiga solo se puede construir después de botar el nido de ese territorio.",
+    "El nido solo abre el paso: levanta refugios, defiéndelos y mejóralos con caravanas."
   ]
 }
