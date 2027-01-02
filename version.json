@@ -1,12 +1,11 @@
 {
-  "version": "1.0.87",
-  "build": 87,
-  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.87.apk",
-  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.87.apk",
+  "version": "1.0.89",
+  "build": 89,
+  "url": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.89.apk",
+  "apk": "https://github.com/DavichoAzorin89/idle-forest-version/raw/apk/IdleForest-1.0.89.apk",
   "notes": [
-    "Una cordillera continua separa tu valle de la tierra enemiga. A pie solo se cruza por el Paso del Este; tu héroe puede escalarla.",
-    "La geografía ahora es más natural: la cordillera serpentea y los cerros se agrupan.",
-    "La guía de inicio ocupa una franja delgada abajo y ya no tapa a tu leñador.",
-    "El recorrido de la guía vuela más lento y muestra un mapita con el camino."
+    "Nuevo objetivo: conquistar la tierra enemiga, dividida en 10 territorios.",
+    "Cada territorio tiene un nido con guardias. Si lo botas, la tierra sana, ahí no aparecen más zombis y las hordas se achican.",
+    "El mapa muestra qué territorios puedes atacar, y arriba ves cuántos llevas."
   ]
 }
